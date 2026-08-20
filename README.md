@@ -1,26 +1,25 @@
-# Introduction
+# Kodexe AI Chatbot
 
-TODO: Give a short introduction of your project. Let this section explain the objectives or the motivation behind this project.
+A scalable, AI-driven enterprise chatbot built with **C#, .NET 9, ASP.NET Core, and Azure OpenAI**. The application uses Retrieval-Augmented Generation (RAG) to retrieve business data and generate context-aware responses through **GPT-4o-mini**.
 
-# Getting Started
+<img width="1622" height="983" alt="AIchatbot2" src="https://github.com/user-attachments/assets/0a68f713-6e24-4ede-814e-a528c4a98815" />
 
-TODO: Guide users through getting your code up and running on their own system. In this section you can talk about:
+## Overview
 
-1. Installation process
-2. Software dependencies
-3. Latest releases
-4. API references
+Kodexe AI Chatbot was developed as an AI-powered interface for querying information distributed across enterprise systems.
+Instead of requiring users to manually search databases, documents, or product systems, the chatbot allows them to ask questions in natural language.
 
-# Build and Test
+## Key Features
 
-TODO: Describe and show how to build your code and run the tests.
+- Built a scalable **C# / .NET 9 / ASP.NET Core** AI chatbot with an interactive Blazor interface.
+- Integrated **Azure OpenAI** and **GPT-4o-mini** for natural-language processing and intelligent, streaming responses.
+- Implemented multi-source data retrieval across **Azure Cosmos DB, Azure SQL, Azure File Storage, and Elasticsearch**.
+- Built a data-ingestion and RAG pipeline for processing both **structured and unstructured enterprise data**.
+- Integrated Azure Storage for document ingestion, including **PDF and Word files** used in testing scenarios.
+- Used **Azure OpenAI embeddings and vector search** to retrieve relevant information before generating responses.
+- Optimized conversation context and data processing to address **LLM token limitations**, enabling queries across larger product datasets.
 
-# Contribute
+## Tech Stack
 
-TODO: Explain how other users and developers can contribute to make your code better.
+`C#` · `.NET 9` · `ASP.NET Core` · `Blazor` · `Azure OpenAI` · `GPT-4o-mini` · `Semantic Kernel` · `Azure Cosmos DB` · `Azure SQL` · `Azure Storage` · `Elasticsearch` · `Vector Search`
 
-If you want to learn more about creating good readme files then refer the following [guidelines](https://docs.microsoft.com/en-us/azure/devops/repos/git/create-a-readme?view=azure-devops). You can also seek inspiration from the below readme files:
-
-- [ASP.NET Core](https://github.com/aspnet/Home)
-- [Visual Studio Code](https://github.com/Microsoft/vscode)
-- [Chakra Core](https://github.com/Microsoft/ChakraCore)
